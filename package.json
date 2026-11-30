@@ -27,7 +27,7 @@
   "license": "MIT",
   "devDependencies": {
     "@babel/cli": "^8.0.0-beta.2",
-    "@babel/core": "^8.0.0-beta.2",
+    "@babel/core": "^8.0.0-rc.5",
     "@babel/eslint-parser": "^8.0.0-beta.2",
     "@babel/plugin-external-helpers": "^8.0.0-beta.2",
     "@babel/plugin-transform-class-properties": "^8.0.0-beta.2",
